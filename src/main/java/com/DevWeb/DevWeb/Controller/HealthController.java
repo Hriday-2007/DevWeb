@@ -1,4 +1,4 @@
-package com.DevWeb.DevWeb;
+package com.DevWeb.DevWeb.Controller;
 
 
 import org.springframework.web.bind.annotation.GetMapping;
