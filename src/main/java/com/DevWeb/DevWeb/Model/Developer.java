@@ -17,7 +17,7 @@ public class Developer {
     private LocalDateTime createdAt;
 
 
-    Developer(){
+    public Developer(){
         createdAt = LocalDateTime.now();
     }
 
