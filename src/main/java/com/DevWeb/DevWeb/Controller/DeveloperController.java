@@ -35,4 +35,16 @@ public class DeveloperController {
     public Developer createDeveloper(@RequestBody Developer developer){
         developer.setId(idCounter.getAndIncrement());
     }
+
+    @PutMapping("/{id}")
+    public Developer updateDeveloper(@PathVariable Long id,@RequestBody Developer developer){
+        if(!developerStore.containsKey(id)){
+            return new Developer();
+        }else{
+            developerStore.remove(id);
+            developerStore.put(id,developer);
+
+            return developer;
+        }
+    }
 }
